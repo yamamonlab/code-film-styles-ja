@@ -24,4 +24,10 @@ The demo films (1080p and 720p) and stills can be downloaded from [Releases](htt
 - The pictures are AI-generated (OpenAI image generation).
 - Conditions for things yamamonlab does not own, such as fonts, are listed in each style's credits.
 
+## Updating the gallery
+
+Identify the affected films or pages and the acceptance criteria. In the pull request, record the head and base commits, the checks you ran and any gaps. Check playback or rendering for each changed asset in addition to checking the file tree. The release maintainer decides when to publish after the required independent review.
+
+If GitHub confirms that billing or usage limits stopped a check before its first step, a trusted Docker environment can run the corresponding checks. Fix failures that occurred during execution and retest. Hold the decision while checks are pending or their status is unclear.
+
 © 2026 yamamonlab
